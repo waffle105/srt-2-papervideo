@@ -1,0 +1,4 @@
+interface:
+  display_name: "SRT 剪纸视频"
+  short_description: "把字幕做成纯净纸底、剪纸与手撕纸元素逐一出现的讲解视频"
+  default_prompt: "使用 $srt-2-papervideo，将我的 SRT 和口播制作成纸片逐个出现的剪纸风格视频。"
